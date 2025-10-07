@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which of the following is the correct transformation of the sentence <i>“She writes a letter every evening”</i> into the <b>simple past tense</b>?",
+    "options": [
+      "She was writing a letter every evening.",
+      "She wrote a letter every evening.",
+      "She has written a letter every evening.",
+      "She will write a letter every evening."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Transform <i>“He is playing football now”</i> into the <b>future continuous tense</b>.",
+    "options": [
+      "He plays football tomorrow.",
+      "He was playing football yesterday.",
+      "He will be playing football tomorrow.",
+      "He has been playing football."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Which of the following is the correct transformation of <b><i>“She has finished her homework”</i></b> into the <b>past perfect tense</b>?",
+    "options": [
+      "She finished her homework.",
+      "She had finished her homework.",
+      "She will have finished her homework.",
+      "She was finishing her homework."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "How do we transform <i>“He has been studying for three hours”</i> into the <b>negative past perfect continuous tense</b>?",
+    "options": [
+      "He did not study for three hours.",
+      "He has not been studying for three hours.",
+      "He was not studying for three hours.",
+      "He had not been studying for three hours."
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Transform the following question into the <b>future tense.</b><br><b>“Does she sing at the concert?”</b>",
+    "options": [
+      "Did she sing at the concert?",
+      "Will she sing at the concert?",
+      "She will sing at the concert.",
+      "Has she sung at the concert?"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Transform <i>“They play cricket every Sunday”</i> into the <b>simple future tense.</b>",
+    "options": [
+      "They will play cricket every Sunday.",
+      "They are playing cricket every Sunday.",
+      "They played cricket every Sunday.",
+      "They have played cricket every Sunday."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Which of the following is the correct transformation of <i>“She is reading a novel”</i> into <b>past continuous tense</b>?",
+    "options": [
+      "She was reading a novel.",
+      "She reads a novel.",
+      "She will be reading a novel.",
+      "She has read a novel."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Transform <i>“I have completed my project”</i> into the <b>future perfect tense</b>.",
+    "options": [
+      "I will complete my project.",
+      "I will be completing my project.",
+      "I had completed my project.",
+      "I will have completed my project."
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which of the following is the correct transformation of <i>“They have been working all day”</i> into <b>past perfect continuous tense</b>?",
+    "options": [
+      "They will have been working all day.",
+      "They had been working all day.",
+      "They were working all day.",
+      "They worked all day."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Transform <i>“He does not like tea”</i> into the <b>simple past tense</b>.",
+    "options": [
+      "He does not like tea.",
+      "He did not like tea.",
+      "He has not liked tea.",
+      "He will not like tea."
+    ],
+    "correct": 1
+  }
+]
